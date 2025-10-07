@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laboratorio: Frutas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Frutas – tabla</h1>
+
+  <!-- Panel de controles (arriba) -->
+  <section class="panel">
+    <div class="campo">
+      <label for="indice">Índice</label>
+      <input id="indice" type="number" placeholder="(auto) length + 1">
+    </div>
+
+    <div class="campo">
+      <label for="fruta">Valor (fruta)</label>
+      <input id="fruta" type="text" placeholder="Ej: Manzana">
+    </div>
+
+    <button id="agregar">Agregar / Actualizar</button>
+  </section>
+
+  <!-- Tabla (abajo) -->
+  <section class="tabla">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Fruta</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="lista">
+        <!-- Filas se pintan con JS -->
+      </tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
